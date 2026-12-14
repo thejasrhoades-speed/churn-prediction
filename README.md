@@ -25,7 +25,9 @@ Targeting the top 20% of test customers (simulated net gain):
 | Risk x value | £23,199 |
 | Random | £6,985 |
 | Risk only | £3,109 |
-**Live demo:** https://churn-prediction-pqqbyzzwbp3d4cvkyfhktu.streamlit.app
+
+##**Live demo:
+https://churn-prediction-pqqbyzzwbp3d4cvkyfhktu.streamlit.app
 
 **Key finding:** ranking by churn risk alone performed worse than random, because the customers most likely to churn are low-value. Weighting by customer value fixed it.
 
