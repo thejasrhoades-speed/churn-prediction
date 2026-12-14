@@ -1,5 +1,7 @@
 # Customer Churn Prediction & Retention Targeting
 
+**Live demo:** https://churn-prediction-pqqbyzzwbp3d4cvkyfhktu.streamlit.app
+
 Predicts which retail customers will not return in the next 90 days, explains why, and estimates the value of targeting them with retention offers.
 
 **Data:** Online Retail II (UCI / Kaggle), ~5.3K customers with purchase history.
@@ -26,18 +28,15 @@ Targeting the top 20% of test customers (simulated net gain):
 | Random | £6,985 |
 | Risk only | £3,109 |
 
-##**Live demo:**
-https://churn-prediction-pqqbyzzwbp3d4cvkyfhktu.streamlit.app
-
 **Key finding:** ranking by churn risk alone performed worse than random, because the customers most likely to churn are low-value. Weighting by customer value fixed it.
 
 ## Assumptions and limitations
-
 - Win-back rate (20%) and cost per contact (£2) are assumptions, adjustable in the dashboard.
 - A saved customer is valued at their average quarterly spend.
 - Retail spend is highly skewed: the top 20 customers (about 2% of the test set) hold about 30% of total quarterly value. Excluding them, risk x value targeting still beats random (£11.5K vs £4.3K net gain at 20% targeting).
 - Test set is ~1,000 customers; results are estimates, not guarantees.
 - Single time cutoff; a rolling-window backtest would be a stronger validation.
+
 ## Files
 - `churn_online_retail_ii.ipynb`: full analysis (cleaning, features, models, SHAP, ROI simulation)
 - `app.py`: Streamlit dashboard
@@ -55,5 +54,3 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 Needs `scored_customers.csv` and `shap_importance.csv` (exported from the notebook) in the same folder.
-
-
