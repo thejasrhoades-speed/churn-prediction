@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+days_between_orders,0.5120174
+recency,0.40730572
+n_products,0.2398966
+monetary,0.23447965
+tenure,0.161342
+avg_order_value,0.12828305
+spend_last_90d,0.09126478
+orders_last_90d,0.08821138
+frequency,0.07077287
+is_uk,0.017869938
