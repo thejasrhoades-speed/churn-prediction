@@ -32,7 +32,7 @@ https://churn-prediction-pqqbyzzwbp3d4cvkyfhktu.streamlit.app
 **Key finding:** ranking by churn risk alone performed worse than random, because the customers most likely to churn are low-value. Weighting by customer value fixed it.
 
 ## Assumptions and limitations
-## Assumptions and limitations
+
 - Win-back rate (20%) and cost per contact (£2) are assumptions, adjustable in the dashboard.
 - A saved customer is valued at their average quarterly spend.
 - Retail spend is highly skewed: the top 20 customers (about 2% of the test set) hold about 30% of total quarterly value. Excluding them, risk x value targeting still beats random (£11.5K vs £4.3K net gain at 20% targeting).
